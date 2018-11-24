@@ -5,3 +5,4 @@
 
 ## DCB
 * [[SB DCB testing procedure]]
+* [[DCB jumper configuration]]
