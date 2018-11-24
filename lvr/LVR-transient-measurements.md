@@ -1,5 +1,5 @@
 ## Gen 2
-### 2.5 V, Before power-on
+### 2.5 V, before power-on
 We observed a ~100 mV idle voltage, but this should be fine. Note that it is
 displayed as negative because the orientation of the probe was wrong. In
 reality, it is a positive voltage.
