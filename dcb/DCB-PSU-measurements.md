@@ -1,8 +1,6 @@
 Note these are measured from an outdated setup: Sorensen for 1.5 V, and Rigol
-for 2.5 V.
-
-Currently, we can either use all 3 channels of Rigol, or a modified Gen 2
-regulator.
+for 2.5 V. Currently, we can either use all 3 channels of Rigol, or a modified
+Gen 2 regulator.
 
 ## Sorensen
 ### 1.5 V, on
