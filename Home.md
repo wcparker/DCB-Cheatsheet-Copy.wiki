@@ -1,7 +1,7 @@
-## DCB tasks
+## To-do lists
 * [[Major changes to future boards]]
 * [[Suggestions to future boards]]
-* [[List of DCB design validation tests]]
-* [[List of DCB integration tests]]
+* [[List of design validation tests]]
+* [[List of integration tests]]
 
-## DCB cheatsheet
+## DCB
