@@ -53,8 +53,9 @@ things:
 If we read the bias current (`0x17f`), we will get `0x19`. The bias current can
 be computed as:
 ```
-2*0.16*<value_of_reg0x19>
+2 * 0.16 * <value_of_reg0x19>
 ```
+note that the value of register `0x19` is within range `0-255`.
 
 ## To write to GBLD
 Take bias current for example:
