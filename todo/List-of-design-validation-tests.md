@@ -15,8 +15,11 @@
   > We monitored optical power via MiniDAQ: Optical output power and bit error
   > rate seems to be unrelated; cleaning did not help.
 - [ ] Measure temperature increase with max de-rated bias current
-- [ ] Disconnect DCB to MiniDAQ fiber to test if we can still program master
+- [x] Disconnect DCB to MiniDAQ fiber to test if we can still program master
       GBTx registers
+  > This works after Joao manually cleared up MiniDAQ firmware "buffer" (?). We
+  > confirm that we can program the VTRx to increase its bias current with just
+  > 1 fiber (from MiniDAQ to DCB) plugged in.
 
 ### Other:
 - [ ] Blow a test fuse
