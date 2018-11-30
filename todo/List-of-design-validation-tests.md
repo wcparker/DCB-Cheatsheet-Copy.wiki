@@ -26,4 +26,6 @@
 - [ ] Fuse some GBTx masters to our current operation (plan to use them in slice test)
 - [ ] Read out thermistors on MiniDAQ
 - [ ] Measure the temperature of the whole DCB once we install heatsink
-- [ ] Evaluation yield: Commission all 14 DCBs and perform PRBS test
+- [x] Evaluation yield: Commission all 14 DCBs and perform PRBS test
+  > 2 out of 14 would lose connection to the MiniDAQ. The rest seem fine.
+  > Cosmetic damages on 3 boards.
