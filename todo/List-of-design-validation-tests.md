@@ -7,7 +7,6 @@
   > capacitance, it now can regain lock.
 - [x] Test DCB loss of lock state changes with regulator
   > Regulator didn't help.
-- [ ] Test if DCB can power up reliably with regulator
 - [ ] Inject noise to a DCB
 
 ### Optical:
