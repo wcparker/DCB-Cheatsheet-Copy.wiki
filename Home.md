@@ -1,9 +1,3 @@
-## To-do lists
-* [[Major changes to future boards]]
-* [[List of design validation tests]]
-* [[List of integration tests]]
-
-
 ## DCB
 * [[SB DCB testing procedure]]
 * [[DCB jumper configuration]]
