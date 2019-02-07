@@ -3,7 +3,11 @@
 * [[DCB jumper configuration]]
 * [[DCB cheatsheet]]
 * [[DCB PSU measurements]]
+* [[Terminate each elink individually]]
 
 
 ## LVR
 * [[LVR transient measurements]]
+
+## GBTx
+* [[GBTx widebus dataframe explained]]
