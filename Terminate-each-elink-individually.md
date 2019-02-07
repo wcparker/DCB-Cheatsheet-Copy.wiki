@@ -8,7 +8,7 @@ From _GBTX manual v0.15, Table 13 (p. 26)_, we see that for each **egroup**, the
 Now from _GBTX manual v0.15, Table 143 (p. 119)_, we see for each of the **egroup**, the control register (`inEportCtr19X`) are `8-bit` long, which means _supposedly_ we can control up to 8 individual **elinks** per **egroup**.
 
 ## How?
-Let's take **egroup 5 and 6** as an example. To enable termination channels for these two groups, we write `0x1111` to register `0x145-146` (325-326, `inEportCtr197-198`). Note that if we write these 4-Byte out:
+Let's take **egroup 5 and 6** as an example. To enable termination channels for these two groups, we write `0x1111` to register `0x145-146` (325-326, `inEportCtr197-198`). Note that if we write these 2-Byte out:
 
 ```
 0x1     1     1     1
