@@ -1,5 +1,5 @@
 ## Why we want to terminate each elink individually?
-Because for the depopulated DCBs on the beta and gamma variant backplanes, they have reduced number of elinks used. To save power (and satisfies Tom's robustness requirements), we need to turn these off.
+Because for the depopulated DCBs on the beta and beta-SP variant backplanes, they have reduced number of elinks used. To save power (and satisfies Tom's robustness requirements), we need to turn these off.
 
 
 ## Can we do that?
