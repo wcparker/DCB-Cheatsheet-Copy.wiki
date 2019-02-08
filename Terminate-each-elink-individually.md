@@ -15,4 +15,4 @@ Let's take **egroup 5 and 6** as an example. To enable termination channels for 
   ^0001 ^0001 ^0001 ^0001
 ```
 
-_Supposedly_, each `0001` 4-bit controls a single **elink**.
+_Supposedly_, each `0001` 4-bit controls up to **4 elinks** (1 in our particular case).
