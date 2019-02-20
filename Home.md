@@ -1,4 +1,5 @@
 ## DCB
+* [[COMET DCB test]]
 * [[SB DCB testing procedure]]
 * [[DCB jumper configuration]]
 * [[DCB cheatsheet]]
