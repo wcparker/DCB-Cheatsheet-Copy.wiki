@@ -17,4 +17,8 @@ This is the firmware that will be loaded by default on each fresh power-on. To d
 ```
 pcie40_pgm <path_to_pof_file
 ```
-note that here we need a `pof` file, not a `sof` file.
+
+Note that here we need a `pof` file, not a `sof` file. Currently, we have some `pof` files in:
+```
+/opt/lhcb/daq40/firmware
+```
