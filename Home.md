@@ -17,3 +17,7 @@
 
 ## Backplane
 * [[Error checking]]
+
+
+## MiniDAQ
+* [[Program MiniDAQ FPGA]]
