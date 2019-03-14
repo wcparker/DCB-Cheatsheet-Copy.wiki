@@ -7,12 +7,12 @@
 * [[Terminate each elink individually]]
 
 
-## LVR
-* [[LVR transient measurements]]
-
-
 ## GBTx
 * [[GBTx widebus dataframe explained]]
+
+
+## LVR
+* [[LVR transient measurements]]
 
 
 ## Backplane
