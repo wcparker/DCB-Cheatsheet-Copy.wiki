@@ -7,16 +7,16 @@
 * [[Terminate each elink individually]]
 
 
-## GBTx
-* [[GBTx widebus dataframe explained]]
-
-
 ## LVR
 * [[LVR transient measurements]]
 
 
 ## Backplane
 * [[Error checking]]
+
+
+## GBTx
+* [[GBTx widebus dataframe explained]]
 
 
 ## MiniDAQ
